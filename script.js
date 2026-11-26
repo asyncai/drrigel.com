@@ -536,11 +536,11 @@ function animateValue(element, start, end, duration = 1500) {
     const timer = setInterval(() => {
         current += increment;
         if (current >= end) {
-            element.textContent = end + '+';
+            element.textContent = end.toLocaleString('en-US') + '+';
             element.classList.add('animated');
             clearInterval(timer);
         } else {
-            element.textContent = Math.floor(current) + '+';
+            element.textContent = Math.floor(current).toLocaleString('en-US') + '+';
         }
     }, 16);
 }
